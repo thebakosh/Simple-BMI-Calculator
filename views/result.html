@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Result Page</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="calculator-card">
+        <h1>Your Result</h1>
+        <div id="bmi-display" style="font-size: 3rem; font-weight: bold;">--</div>
+        <p>Category: <span id="category-display" style="font-weight: bold;">--</span></p>
+        
+        <a href="/" class="btn-calculate" style="text-decoration: none; display: block; margin-top: 20px;">Calculate Again</a>
+    </div>
+
+    <script>
+        const params = new URLSearchParams(window.location.search);
+        const bmi = params.get('bmi');
+        const category = params.get('cat');
+        const color = params.get('col');
+
+        if (bmi) {
+            const display = document.getElementById('bmi-display');
+            display.innerText = bmi;
+            display.style.color = color;
+            document.getElementById('category-display').innerText = category;
+        }
+    </script>
+</body>
+</html>

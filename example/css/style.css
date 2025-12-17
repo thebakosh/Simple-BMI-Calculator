@@ -1,0 +1,118 @@
+body {
+    font-family: 'Inter', -apple-system, sans-serif;
+    background-color: #f8f9fa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.calculator-card {
+    background: #ffffff;
+    width: 100%;
+    max-width: 360px;
+    padding: 2.5rem;
+    border-radius: 24px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.03);
+    text-align: center;
+}
+
+h1 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #1a1a1a;
+    margin-bottom: 0.5rem;
+}
+
+p {
+    font-size: 0.9rem;
+    color: #909090;
+    margin-bottom: 2rem;
+}
+
+.input-group {
+    text-align: left;
+    margin-bottom: 1.2rem;
+}
+
+label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: #444;
+    margin-bottom: 6px;
+    margin-left: 4px;
+}
+
+input {
+    width: 100%;
+    padding: 14px 18px;
+    background-color: #f1f3f5;
+    border: 2px solid transparent;
+    border-radius: 16px;
+    font-size: 1rem;
+    box-sizing: border-box;
+    transition: all 0.2s ease;
+    outline: none;
+}
+
+input:focus {
+    background-color: #ffffff;
+    border-color: #e9ecef;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.btn-calculate {
+    width: 100%;
+    padding: 16px;
+    background-color: #1a1a1a;
+    color: #ffffff;
+    border: none;
+    border-radius: 16px;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    margin-top: 1rem;
+    transition: transform 0.2s ease;
+}
+
+.btn-calculate:hover {
+    transform: scale(1.02);
+}
+
+#bmi-display {
+    font-size: 4rem;
+    font-weight: 700;
+    margin: 1rem 0;
+    letter-spacing: -2px;
+    word-wrap: break-word;
+}
+
+.result-label {
+    font-size: 0.9rem;
+    color: #909090;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+@media (max-width: 480px) {
+    .calculator-card {
+        padding: 1.5rem; 
+        border-radius: 20px;
+    }
+
+    h1 {
+        font-size: 1.25rem;
+    }
+
+    #bmi-display {
+        font-size: 3rem;
+    }
+
+    input {
+        padding: 12px 15px;
+    }
+}
